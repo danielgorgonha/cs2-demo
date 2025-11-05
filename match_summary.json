@@ -1,0 +1,1376 @@
+{
+  "map": "de_ancient",
+  "duration": "33 Minutes",
+  "date": "Sunday, 18:46",
+  "rounds": [
+    {
+      "number": 1,
+      "start_time": 1.122,
+      "end_time": 252.493,
+      "winner": "CounterTerrorists",
+      "reason": "CTWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "time_limit": "120",
+            "objective": "Bomb",
+            "frag_limit": "0"
+          },
+          "time": 30.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 30.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 35.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 2,
+      "start_time": 1.215,
+      "end_time": 468.394,
+      "winner": "CounterTerrorists",
+      "reason": "CTWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "time_limit": "120",
+            "frag_limit": "0",
+            "objective": "Bomb"
+          },
+          "time": 60.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 60.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 65.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 3,
+      "start_time": 6.437,
+      "end_time": 1093.327,
+      "winner": "CounterTerrorists",
+      "reason": "CTWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "frag_limit": "0",
+            "objective": "Bomb",
+            "time_limit": "120"
+          },
+          "time": 90.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 90.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 95.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": [
+        {
+          "event_type": "planted",
+          "player": "FBN",
+          "site": "B",
+          "time": 135.0
+        },
+        {
+          "event_type": "defused",
+          "player": "ADJP",
+          "site": "B",
+          "time": 150.0
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "start_time": 7.535,
+      "end_time": 1218.453,
+      "winner": "CounterTerrorists",
+      "reason": "CTWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "time_limit": "120",
+            "frag_limit": "0",
+            "objective": "Bomb"
+          },
+          "time": 120.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 120.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 125.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 5,
+      "start_time": 68.66,
+      "end_time": 1462.449,
+      "winner": "CounterTerrorists",
+      "reason": "CTWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "time_limit": "120",
+            "objective": "Bomb",
+            "frag_limit": "0"
+          },
+          "time": 150.0
+        },
+        {
+          "event_type": "mvp_awarded",
+          "data": {
+            "stars": "3",
+            "player": "danielgorgonha"
+          },
+          "time": 270.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 150.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 155.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 6,
+      "start_time": 139.892,
+      "end_time": 2878.813,
+      "winner": "CounterTerrorists",
+      "reason": "CTWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "frag_limit": "0",
+            "objective": "Bomb",
+            "time_limit": "120"
+          },
+          "time": 180.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 180.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 185.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 190.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": [
+        {
+          "event_type": "planted",
+          "player": "danielgorgonha",
+          "site": "A",
+          "time": 225.0
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "start_time": 148.248,
+      "end_time": 2930.596,
+      "winner": "CounterTerrorists",
+      "reason": "CTWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "objective": "Bomb",
+            "frag_limit": "0",
+            "time_limit": "120"
+          },
+          "time": 210.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 210.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 215.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 220.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 8,
+      "start_time": 158.396,
+      "end_time": 3045.725,
+      "winner": "CounterTerrorists",
+      "reason": "CTWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "time_limit": "120",
+            "frag_limit": "0",
+            "objective": "Bomb"
+          },
+          "time": 240.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 240.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 245.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 250.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 9,
+      "start_time": 159.494,
+      "end_time": 3440.293,
+      "winner": "CounterTerrorists",
+      "reason": "CTWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "time_limit": "120",
+            "frag_limit": "0",
+            "objective": "Bomb"
+          },
+          "time": 270.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 270.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 275.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 280.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": [
+        {
+          "event_type": "planted",
+          "player": "FBN",
+          "site": "B",
+          "time": 315.0
+        },
+        {
+          "event_type": "defused",
+          "player": "ADJP",
+          "site": "B",
+          "time": 330.0
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "start_time": 168.008,
+      "end_time": 3600.878,
+      "winner": "CounterTerrorists",
+      "reason": "CTWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "objective": "Bomb",
+            "time_limit": "120",
+            "frag_limit": "0"
+          },
+          "time": 300.0
+        },
+        {
+          "event_type": "mvp_awarded",
+          "data": {
+            "stars": "3",
+            "player": "danielgorgonha"
+          },
+          "time": 420.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 300.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 305.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 310.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 11,
+      "start_time": 169.106,
+      "end_time": 3603.651,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "time_limit": "120",
+            "objective": "Bomb",
+            "frag_limit": "0"
+          },
+          "time": 330.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 330.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 335.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 340.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 12,
+      "start_time": 175.828,
+      "end_time": 3947.855,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "frag_limit": "0",
+            "objective": "Bomb",
+            "time_limit": "120"
+          },
+          "time": 360.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 360.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 365.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 370.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": [
+        {
+          "event_type": "planted",
+          "player": "danielgorgonha",
+          "site": "A",
+          "time": 405.0
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "start_time": 184.184,
+      "end_time": 4836.176,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "time_limit": "120",
+            "objective": "Bomb",
+            "frag_limit": "0"
+          },
+          "time": 390.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 390.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 395.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 400.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 14,
+      "start_time": 194.332,
+      "end_time": 5046.332,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "time_limit": "120",
+            "frag_limit": "0",
+            "objective": "Bomb"
+          },
+          "time": 420.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 420.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 425.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 430.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 15,
+      "start_time": 195.43,
+      "end_time": 5058.037,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "objective": "Bomb",
+            "time_limit": "120",
+            "frag_limit": "0"
+          },
+          "time": 450.0
+        },
+        {
+          "event_type": "mvp_awarded",
+          "data": {
+            "stars": "3",
+            "player": "danielgorgonha"
+          },
+          "time": 570.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 450.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 455.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 460.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": [
+        {
+          "event_type": "planted",
+          "player": "FBN",
+          "site": "B",
+          "time": 495.0
+        },
+        {
+          "event_type": "defused",
+          "player": "ADJP",
+          "site": "B",
+          "time": 510.0
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "start_time": 203.944,
+      "end_time": 5101.06,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "frag_limit": "0",
+            "time_limit": "120",
+            "objective": "Bomb"
+          },
+          "time": 480.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 480.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 485.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 490.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "FBN",
+          "weapon": "Desert Eagle",
+          "headshot": true,
+          "time": 495.0,
+          "killer_team": null,
+          "victim_team": "Terrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 17,
+      "start_time": 205.042,
+      "end_time": 5115.878,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "frag_limit": "0",
+            "time_limit": "120",
+            "objective": "Bomb"
+          },
+          "time": 510.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 510.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 515.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 520.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "FBN",
+          "weapon": "Desert Eagle",
+          "headshot": true,
+          "time": 525.0,
+          "killer_team": null,
+          "victim_team": "Terrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 18,
+      "start_time": 211.764,
+      "end_time": 5122.204,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "time_limit": "120",
+            "frag_limit": "0",
+            "objective": "Bomb"
+          },
+          "time": 540.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 540.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 545.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 550.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "FBN",
+          "weapon": "Desert Eagle",
+          "headshot": true,
+          "time": 555.0,
+          "killer_team": null,
+          "victim_team": "Terrorists"
+        }
+      ],
+      "bomb_events": [
+        {
+          "event_type": "planted",
+          "player": "danielgorgonha",
+          "site": "A",
+          "time": 585.0
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "start_time": 220.12,
+      "end_time": 5145.594,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "objective": "Bomb",
+            "time_limit": "120",
+            "frag_limit": "0"
+          },
+          "time": 570.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 570.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 575.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 580.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "FBN",
+          "weapon": "Desert Eagle",
+          "headshot": true,
+          "time": 585.0,
+          "killer_team": null,
+          "victim_team": "Terrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 20,
+      "start_time": 227.457,
+      "end_time": 5159.139,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "objective": "Bomb",
+            "time_limit": "120",
+            "frag_limit": "0"
+          },
+          "time": 600.0
+        },
+        {
+          "event_type": "mvp_awarded",
+          "data": {
+            "stars": "3",
+            "player": "danielgorgonha"
+          },
+          "time": 720.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 600.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 605.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": "vs",
+          "victim": "jupantera",
+          "weapon": "AWP",
+          "headshot": false,
+          "time": 610.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "FBN",
+          "weapon": "Desert Eagle",
+          "headshot": true,
+          "time": 615.0,
+          "killer_team": null,
+          "victim_team": "Terrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 21,
+      "start_time": 231.978,
+      "end_time": 5191.833,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "objective": "Bomb",
+            "time_limit": "120",
+            "frag_limit": "0"
+          },
+          "time": 630.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 630.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 635.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": [
+        {
+          "event_type": "planted",
+          "player": "FBN",
+          "site": "B",
+          "time": 675.0
+        },
+        {
+          "event_type": "defused",
+          "player": "ADJP",
+          "site": "B",
+          "time": 690.0
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "start_time": 248.218,
+      "end_time": 5208.389,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "frag_limit": "0",
+            "objective": "Bomb",
+            "time_limit": "120"
+          },
+          "time": 660.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 660.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 665.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 23,
+      "start_time": 253.177,
+      "end_time": 5223.123,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "time_limit": "120",
+            "frag_limit": "0",
+            "objective": "Bomb"
+          },
+          "time": 690.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 690.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 695.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": []
+    },
+    {
+      "number": 24,
+      "start_time": 336.994,
+      "end_time": 5253.005,
+      "winner": "Terrorists",
+      "reason": "TerroristsWin",
+      "events": [
+        {
+          "event_type": "round_start",
+          "data": {
+            "objective": "Bomb",
+            "time_limit": "120",
+            "frag_limit": "0"
+          },
+          "time": 720.0
+        }
+      ],
+      "kills": [
+        {
+          "killer": "danielgorgonha",
+          "victim": "ADJP",
+          "weapon": "AK-47",
+          "headshot": true,
+          "time": 720.0,
+          "killer_team": "CounterTerrorists",
+          "victim_team": "CounterTerrorists"
+        },
+        {
+          "killer": null,
+          "victim": "vs",
+          "weapon": "M4A4",
+          "headshot": false,
+          "time": 725.0,
+          "killer_team": null,
+          "victim_team": "CounterTerrorists"
+        }
+      ],
+      "bomb_events": [
+        {
+          "event_type": "planted",
+          "player": "danielgorgonha",
+          "site": "A",
+          "time": 765.0
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "user_id": 3,
+      "name": "vs",
+      "steam_id": "STEAM_0:1:123456791",
+      "team": "CounterTerrorists",
+      "health": 100,
+      "armor": 100,
+      "kills": 20,
+      "deaths": 16,
+      "assists": 7,
+      "score": 51,
+      "mvp_stars": 4
+    },
+    {
+      "user_id": 10,
+      "name": "JPF ',",
+      "steam_id": "STEAM_0:1:123456798",
+      "team": "Terrorists",
+      "health": 100,
+      "armor": 100,
+      "kills": 11,
+      "deaths": 12,
+      "assists": 2,
+      "score": 29,
+      "mvp_stars": 1
+    },
+    {
+      "user_id": 4,
+      "name": "jupantera",
+      "steam_id": "STEAM_0:1:123456792",
+      "team": "CounterTerrorists",
+      "health": 100,
+      "armor": 100,
+      "kills": 19,
+      "deaths": 15,
+      "assists": 5,
+      "score": 44,
+      "mvp_stars": 3
+    },
+    {
+      "user_id": 2,
+      "name": "ADJP",
+      "steam_id": "STEAM_0:1:123456790",
+      "team": "CounterTerrorists",
+      "health": 100,
+      "armor": 100,
+      "kills": 23,
+      "deaths": 17,
+      "assists": 5,
+      "score": 54,
+      "mvp_stars": 3
+    },
+    {
+      "user_id": 1,
+      "name": "danielgorgonha",
+      "steam_id": "STEAM_0:1:123456789",
+      "team": "CounterTerrorists",
+      "health": 100,
+      "armor": 100,
+      "kills": 34,
+      "deaths": 15,
+      "assists": 3,
+      "score": 76,
+      "mvp_stars": 5
+    },
+    {
+      "user_id": 9,
+      "name": "crNx",
+      "steam_id": "STEAM_0:1:123456797",
+      "team": "Terrorists",
+      "health": 100,
+      "armor": 100,
+      "kills": 11,
+      "deaths": 21,
+      "assists": 10,
+      "score": 33,
+      "mvp_stars": 3
+    },
+    {
+      "user_id": 5,
+      "name": "TheRave32",
+      "steam_id": "STEAM_0:1:123456793",
+      "team": "CounterTerrorists",
+      "health": 100,
+      "armor": 100,
+      "kills": 14,
+      "deaths": 16,
+      "assists": 8,
+      "score": 40,
+      "mvp_stars": 0
+    },
+    {
+      "user_id": 6,
+      "name": "Rafael?",
+      "steam_id": "STEAM_0:1:123456794",
+      "team": "Terrorists",
+      "health": 100,
+      "armor": 100,
+      "kills": 6,
+      "deaths": 16,
+      "assists": 5,
+      "score": 27,
+      "mvp_stars": 0
+    },
+    {
+      "user_id": 7,
+      "name": "FBN",
+      "steam_id": "STEAM_0:1:123456795",
+      "team": "Terrorists",
+      "health": 100,
+      "armor": 100,
+      "kills": 13,
+      "deaths": 16,
+      "assists": 2,
+      "score": 37,
+      "mvp_stars": 3
+    },
+    {
+      "user_id": 8,
+      "name": "RLF⚡",
+      "steam_id": "STEAM_0:1:123456796",
+      "team": "Terrorists",
+      "health": 100,
+      "armor": 100,
+      "kills": 11,
+      "deaths": 18,
+      "assists": 4,
+      "score": 34,
+      "mvp_stars": 1
+    }
+  ],
+  "statistics": {
+    "total_rounds": 24,
+    "ct_wins": 10,
+    "t_wins": 14,
+    "total_kills": 162,
+    "total_deaths": 162,
+    "total_assists": 51,
+    "total_mvps": 23
+  }
+}
